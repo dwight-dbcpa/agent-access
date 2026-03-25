@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Access — End-User License Agreement</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 40px 20px; color: #333; line-height: 1.7; }
+        h1 { font-size: 1.8em; margin-bottom: 0.2em; }
+        h2 { font-size: 1.3em; margin-top: 2em; color: #444; }
+        .meta { color: #666; font-size: 0.9em; margin-bottom: 2em; }
+        .company { font-weight: 600; }
+    </style>
+</head>
+<body>
+    <h1>End-User License Agreement</h1>
+    <p class="meta"><span class="company">Agent Access</span> by David Bearchell CPA, LLC &mdash; Last updated: March 25, 2026</p>
+
+    <h2>1. Overview</h2>
+    <p>Agent Access is an internal integration tool developed and operated by David Bearchell CPA, LLC ("DBCPA," "we," "us") for the purpose of connecting to QuickBooks Online company files via the Intuit QuickBooks API. The application is used exclusively by DBCPA to access client accounting data in the course of providing professional bookkeeping and CFO services.</p>
+
+    <h2>2. Authorized Use</h2>
+    <p>By authorizing Agent Access to connect to your QuickBooks Online company, you grant DBCPA permission to access your QuickBooks Online data through the Intuit API for the purpose of providing agreed-upon accounting and advisory services. This access is limited to the accounting scope as defined by Intuit's OAuth 2.0 framework.</p>
+
+    <h2>3. Data Access</h2>
+    <p>Agent Access requests read and write access to QuickBooks Online accounting data, including but not limited to: financial reports, chart of accounts, journal entries, invoices, bills, payments, customers, and vendors. Access is limited to the <code>com.intuit.quickbooks.accounting</code> scope. Agent Access does not access payment processing, payroll, or data outside the accounting scope.</p>
+
+    <h2>4. Data Handling</h2>
+    <p>All data accessed through Agent Access is handled in accordance with our professional obligations as a licensed CPA firm. OAuth tokens are encrypted at rest using AES-256-GCM encryption and stored securely on privately hosted infrastructure. No client data is shared with third parties beyond what is necessary to operate the Intuit API connection.</p>
+
+    <h2>5. Disconnecting</h2>
+    <p>You may revoke Agent Access's connection to your QuickBooks Online company at any time through QuickBooks Online's "Manage Apps" settings or by requesting disconnection from DBCPA. Upon disconnection, stored tokens for your company are deleted.</p>
+
+    <h2>6. No Warranty</h2>
+    <p>Agent Access is provided "as is" as an internal tool of DBCPA. We make no warranties regarding availability, accuracy of data retrieval, or fitness for any purpose beyond the professional services agreed upon between DBCPA and its clients.</p>
+
+    <h2>7. Limitation of Liability</h2>
+    <p>DBCPA's liability related to Agent Access is limited to the scope of the professional services engagement between DBCPA and the client. DBCPA is not liable for any issues arising from Intuit API availability, data accuracy within QuickBooks Online, or unauthorized access resulting from compromised client credentials.</p>
+
+    <h2>8. Changes</h2>
+    <p>We may update this agreement as needed. Continued authorization of Agent Access after changes constitutes acceptance of the updated terms.</p>
+
+    <h2>9. Contact</h2>
+    <p>Questions about Agent Access or this agreement may be directed to:<br>
+    David Bearchell CPA, LLC<br>
+    <a href="mailto:david@dbcpallc.com">david@dbcpallc.com</a><br>
+    <a href="https://www.dbcpallc.com">www.dbcpallc.com</a></p>
+</body>
+</html>
